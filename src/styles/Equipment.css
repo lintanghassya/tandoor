@@ -1,32 +1,37 @@
 .equip-page {
-  padding: 80px 0;
+  padding: 80px 80px;
   background: #f8f8f8;
+}
+
+.equip-container {
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 /* HEADER */
 
 .equip-header {
-  text-align: center;
+  text-align: left;
   margin-bottom: 40px;
 }
 
-.equip-header__title {
-  font-size: 32px;
-  font-weight: 700;
+.equip-page {
+  background: #f8f8f8;
+  padding: 80px 0;
 }
 
-.equip-header__subtitle {
-  color: #666;
-  margin-top: 10px;
+.equip-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
-
 /* FILTER */
 
 .equip-filters {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 10px;
-  margin-bottom: 40px;
+  margin-bottom: 20px;
 }
 
 .filter-btn {

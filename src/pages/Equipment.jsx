@@ -7,11 +7,14 @@ import "../styles/Equipment.css"
 function Equipment({ setPage }) {
   return (
     <>
-      <Navbar setPage={setPage} />
-      <EquipmentHeader />
-      <EquipmentFilter />
-      <EquipmentGrid />
-    </>
+  <Navbar setPage={setPage} />
+
+  <div className="equip-container">
+    <EquipmentHeader />
+    <EquipmentFilter />
+    <EquipmentGrid />
+  </div>
+</>
   )
 }
 
