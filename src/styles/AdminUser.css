@@ -107,7 +107,14 @@ body {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
+.table-title {
+  color: #1a5319;
+  font-size: 24px;
+  font-weight: 700;
+}
+
 .table-container {
+  background: white;
   border: 1px solid #e0e0e0;
   border-radius: 15px;
   padding: 25px;
@@ -199,7 +206,7 @@ body {
 }
 
 .user-table th {
-  text-align: left;
+  text-align: center;
   padding: 15px;
   color: #444;
   border-bottom: 1px solid #eee;
@@ -207,8 +214,56 @@ body {
 
 .user-table td {
   padding: 20px 15px;
+  text-align: center;
   color: #333;
   border-bottom: 1px solid #eee;
+}
+
+.lahan-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+}
+
+.lahan-badge {
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  padding: 2px 12px;
+  font-size: 11px;
+  background-color: #fff;
+  color: #333;
+}
+
+.lahan-item {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.lahan-nama {
+  color: #27ae60; /* Warna Hijau */
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.lahan-luas {
+  color: #999;
+  font-size: 10px;
+}
+
+.user-table td {
+  vertical-align: middle;
+  padding: 12px 8px;
+}
+
+.text-gray {
+  color: #666;
+}
+
+.font-bold {
+  font-weight: 600;
 }
 
 .modal-overlay {

@@ -11,6 +11,7 @@ import packageImg from '../../assets/package.png';
 import deliveryImg from '../../assets/package_car.png';
 import timeImg from '../../assets/Time.png';
 import exportImg from '../../assets/Export.png';
+import package2Img from '../../assets/package (1).png';
 
 const AdminPeralatan = () => {
   const navigate = useNavigate();
@@ -70,9 +71,27 @@ const AdminPeralatan = () => {
     <div className="admin-wrapper">
       <nav className="navbar">
         <div className="nav-container">
-          <div className="brand-logo">tandoor</div>
-          <div className="user-profile">Admin</div>
-        </div>
+    <div className="brand-logo">tandoor</div>
+    <div className="user-nav-wrapper"> {/* Wrapper baru agar rapi */}
+      <div className="user-profile">Admin</div>
+      <button className="logout-btn" onClick={() => navigate('/login')}>
+        <svg 
+          width="18" 
+          height="18" 
+          viewBox="0 0 24 24" 
+          fill="none" 
+          stroke="currentColor" 
+          strokeWidth="2" 
+          strokeLinecap="round" 
+          strokeLinejoin="round"
+        >
+          <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+          <polyline points="16 17 21 12 16 7"></polyline>
+          <line x1="21" y1="12" x2="9" y2="12"></line>
+        </svg>
+      </button>
+    </div>
+  </div>
       </nav>
 
       <div className="main-content">
@@ -87,7 +106,7 @@ const AdminPeralatan = () => {
             <img src={packageImg} alt="Package" className="custom-icon" />
           </div>
           <div className="stat-card">
-            <div className="stat-info"><span>Pengguna Aktif</span><h2>9</h2></div>
+            <div className="stat-info"><span>Pengguna Aktif</span><h2>3</h2></div>
             <img src={groupImg} alt="Group" className="custom-icon" />
           </div>
           <div className="stat-card">
@@ -102,7 +121,7 @@ const AdminPeralatan = () => {
       
         <div className="tab-navigation">
           <button 
-            className={`tab-btn ${location.pathname === '/admin-dashboard' || location.pathname === '/' ? 'active' : ''}`} 
+            className={`tab-btn ${location.pathname === '/admin-dashboard' ? 'active' : ''}`} 
             onClick={() => navigate('/admin-dashboard')}> 
             Permintaan Sewa <img src={deskImg} alt="Desk" style={{ width: '16px', height: '16px', marginLeft: '5px' }} className="tab-icon-small" />
           </button>
@@ -112,7 +131,12 @@ const AdminPeralatan = () => {
             Pengguna <img src={userImg} alt="User" style={{ width: '16px', height: '16px', marginLeft: '5px' }} className="tab-icon-small" />
           </button>
           <button 
-            className={`tab-btn ${location.pathname === '/admin-peralatan' ? 'active' : ''}`} 
+            className={`tab-btn ${location.pathname === '/admin-delivery' ? 'active' : ''}`} 
+            onClick={() => navigate('/admin-delivery')}> 
+            Pengiriman <img src={package2Img} alt="pack" style={{ width: '20px', height: '20px', marginLeft: '5px' }} className="tab-icon-small" />
+          </button>
+          <button 
+            className={`tab-btn ${location.pathname === '/admin-peralatan'|| location.pathname === '/'  ? 'active' : ''}`} 
             onClick={() => navigate('/admin-peralatan')}> 
             Peralatan <img src={delivery2Img} alt="Delivery2" style={{ width: '20px', height: '20px', marginLeft: '5px' }} className="tab-icon-small" />
           </button>
